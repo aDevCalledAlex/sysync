@@ -1,0 +1,12 @@
+tasks:
+  check:
+    cmds:
+      - uv run pytest tests
+    method: timestamp
+    sources:
+      - Taskfile.checks.yaml
+      - pyproject.toml
+      - uv.lock
+      - sysync/**/*
+      - tests/**/*
+version: '3'
